@@ -97,7 +97,7 @@ Leitura: o ano fechou perto do orçado, com Serviços como principal fonte de de
 ## Autora
 
 **Rafaela Campos** | Finanças, Controladoria e Data Analytics
-[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
+[LinkedIn](https://www.linkedin.com/in/rafaela-campos-2839582aa)
 
 ## Licença
 
