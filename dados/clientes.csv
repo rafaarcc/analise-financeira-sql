@@ -1,0 +1,21 @@
+id_cliente,nome,segmento,cidade
+1,Alfa Distribuidora,Servicos,Sao Paulo
+2,Beta Industrial,Varejo,Rio de Janeiro
+3,Cedro Comercial,Industria,Campinas
+4,Delta Servicos,Varejo,Campinas
+5,Eixo Logistica,Servicos,Sao Paulo
+6,Faro Varejo,Servicos,Rio de Janeiro
+7,Gama Tecnologia,Servicos,Sao Paulo
+8,Horizonte Alimentos,Servicos,Belo Horizonte
+9,Ipe Materiais,Varejo,Sao Paulo
+10,Jaguar Embalagens,Varejo,Campinas
+11,Kappa Consultoria,Varejo,Porto Alegre
+12,Lume Moveis,Servicos,Sao Paulo
+13,Marte Autopecas,Servicos,Campinas
+14,Nodo Sistemas,Servicos,Rio de Janeiro
+15,Onix Papelaria,Servicos,Porto Alegre
+16,Prisma Cosmeticos,Industria,Campinas
+17,Quartzo Construcoes,Industria,Porto Alegre
+18,Rota Transportes,Industria,Sao Paulo
+19,Sol Nascente Hortifruti,Varejo,Rio de Janeiro
+20,Topazio Confeccoes,Industria,Curitiba
